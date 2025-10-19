@@ -1,0 +1,46 @@
+body {
+    background-color: black;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.main-container {
+    text-align: center;
+    align-content: center;
+    justify-content: center;
+    background-color: white;
+    border-radius: 15px;
+    padding: 50px;
+    box-shadow: rgba(0, 0, 0, 0.2);
+}
+
+#colorCode {
+    text-align: center;
+    padding: 20px;
+    background: rgb(212, 212, 212);
+    border-radius: 15px;
+    margin-bottom: 15px;
+    font-size: 3em;
+}
+
+button {
+    padding: 20px;
+    box-shadow: rgba(0, 0, 0, 0.2);
+    border-radius: 50px;
+    margin-top: 10px;
+    background-color: rgb(58, 58, 58);
+    color: white;
+    border: none;
+    cursor: pointer;
+    padding: 15px 40px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    transform: translateY(3px);
+}
+
+
